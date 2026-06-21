@@ -1,0 +1,61 @@
+# ---------- 设计文件 ----------
+# 忽略设计稿相关文件，不上传至仓库
+design/
+
+# ---------- 依赖 ----------
+node_modules/
+.pnp
+.pnp.js
+
+# ---------- 构建产物 ----------
+dist/
+build/
+*.tsbuildinfo
+out/
+
+# ---------- 日志 ----------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ---------- 环境变量 ----------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---------- 编辑器 / IDE ----------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ---------- 系统文件 ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ---------- 缓存 ----------
+.cache/
+.parcel-cache/
+.eslintcache
+.vite/
+coverage/
+
+# ---------- 临时文件 ----------
+*.tmp
+*.bak
+*.swp
